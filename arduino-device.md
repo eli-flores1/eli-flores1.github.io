@@ -6,7 +6,7 @@ For our first electronics unit, we learned how to use an Arduino to control elec
 
 My device has **six LEDs** (green, white, blue, red, blue, and red) lined up on a breadboard. The Arduino turns them on and off in a pattern, so the lights look like they're moving down the line, similar to the running lights you see on signs or holiday decorations.
 
-![My Arduino LED project](/images/arduino-device.jpg)
+<img width="720" height="960" alt="952324324_4501484166772848_5282130537846621156_n (1)" src="https://github.com/user-attachments/assets/5ec4e593-e9b0-47c7-8129-05b0b9baf6ce" />
 *My finished circuit: six LEDs on a breadboard, wired to an Elegoo Uno R3.*
 
 ## Parts I Used
