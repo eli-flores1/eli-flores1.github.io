@@ -2,7 +2,7 @@
 
 
 ## Overview
-For Unit 2, I built a simple 3D scanner. It uses a stepper motor and an IR distance sensor. The motor sweeps the sensor across the object, and the sensor measures how far away things are at each spot. The Python program on my laptop turns the points into a data plot, which shows a 3D dot picture of the object's shape.
+For Unit 2, I built a simple 2D scanner. (not 3d scanner because my group had a late start). It uses a stepper motor and an IR distance sensor. The motor sweeps the sensor across the object, and the sensor measures how far away things are at each spot. The Python program on my laptop turns the points into a data plot, which shows a 3D dot picture of the object's shape.
 
 
 ## How the scanner works
@@ -32,7 +32,7 @@ First you do an X scan. Then you turn the scanner 90 degrees and do a Y scan. Ea
 
 
 ## What was difficult
-The hardest part was getting the code to work. I also got stuck on building the actual motors, since it smoked.
+The hardest part was getting the code to work, it failed multiple times and we didn't know how to fix it. We used claude and ChatGPT to help and eventually we fixed it. I also got stuck on building the actual motors, since it smoked and burned a lot. 
 
 
 ## Final build
@@ -554,7 +554,7 @@ I used AI just for the wiring and the code. AI wrote this version of the code.
 
 
 ## Groupwork discussion
-Olivia and I were partners. I used AI to write the code while Olivia built the motors.
+Olivia and I were partners. I used ChatGPT to help me when I got stuck trying to build the motor and the breadboard. Olivia used some AI to help her write the code. 
 
 
 ## Classroom community
